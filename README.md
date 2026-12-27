@@ -23,4 +23,5 @@ This is my Excel practice project. It contains exercises using different Excel f
 - Microsoft Excel
 
 ## Author
+DENISH PARMAR
 Created as part of my Excel learning and practice.
